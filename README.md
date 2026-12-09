@@ -47,22 +47,34 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 28,329 · **Forks**: 3,287 · **Open issues**: 1,808 · **Contributors**: 359
+- **Stars**: 28,331 · **Forks**: 3,287 · **Open issues**: 1,808 · **Contributors**: 359
 
 ## Totals (cumulative)
 
-- **Releases**: 205 · **Merged PRs**: 1309 · **Open PRs**: 21 · **Closed issues**: 1803 · **Open issues**: 5 · **Commits**: 6752
+- **Releases**: 205 · **Merged PRs**: 1309 · **Open PRs**: 24 · **Closed issues**: 1803 · **Open issues**: 5 · **Commits**: 6752
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 21 | 14 | 3 | 3 | 20 |
-| last60d | 2026-10-09 | 2 | 57 | 21 | 7 | 5 | 64 |
-| 90d | 2026-09-09 | 4 | 83 | 21 | 17 | 5 | 102 |
-| last180d | 2026-06-11 | 14 | 135 | 21 | 28 | 5 | 204 |
-| 360d | 2025-12-13 | 21 | 189 | 21 | 47 | 5 | 354 |
-| last720d | 2024-12-18 | 74 | 357 | 21 | 108 | 5 | 1268 |
+| 30d | 2026-11-09 | 1 | 21 | 16 | 3 | 3 | 20 |
+| last60d | 2026-10-10 | 2 | 57 | 23 | 7 | 5 | 64 |
+| 90d | 2026-09-10 | 4 | 82 | 24 | 17 | 5 | 102 |
+| last180d | 2026-06-12 | 14 | 134 | 24 | 28 | 5 | 204 |
+| 360d | 2025-12-14 | 21 | 189 | 24 | 47 | 5 | 354 |
+| last720d | 2024-12-19 | 74 | 355 | 24 | 108 | 5 | 1268 |
+
+## Distribution status
+
+Reported by **19** distros on [repology.org](https://repology.org/project/locust). **1** are ✅ on the latest upstream release, **18** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.47.0` | ⚠️ outdated |
+| Debian 14 | `2.47.0` | ⚠️ outdated |
+| Debian 13 | `2.24.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.24.0` | ⚠️ outdated |
+| Homebrew | `2.48.0` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +85,4 @@ Install metadata for locust lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:34:42Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:34:03Z._
