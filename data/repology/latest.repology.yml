@@ -1,56 +1,3 @@
-- repo: debian_12
-  subrepo: bookworm/main
-  srcname: locust
-  binnames:
-    - python3-locust
-  visiblename: locust
-  version: 2.12.1
-  origversion: 2.12.1-1
-  status: outdated
-  maintainers:
-    - morph@debian.org
-    - team+python@tracker.debian.org
-  categories:
-    - misc
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: locust
-  binnames:
-    - python3-locust
-  visiblename: locust
-  version: 2.24.0
-  origversion: 2.24.0-1
-  status: outdated
-  maintainers:
-    - morph@debian.org
-  categories:
-    - misc
-- repo: debian_14
-  subrepo: forky/main
-  srcname: locust
-  binnames:
-    - python3-locust
-  visiblename: locust
-  version: 2.47.0
-  origversion: 2.47.0-1
-  status: newest
-  maintainers:
-    - morph@debian.org
-  categories:
-    - misc
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: locust
-  binnames:
-    - python3-locust
-  visiblename: locust
-  version: 2.47.0
-  origversion: 2.47.0-1
-  status: newest
-  maintainers:
-    - morph@debian.org
-  categories:
-    - misc
 - repo: deepin_25
   subrepo: community
   srcname: locust
@@ -72,7 +19,7 @@
   visiblename: locust
   version: 2.47.0
   origversion: 2.47.0-1
-  status: newest
+  status: outdated
   maintainers:
     - morph@debian.org
   categories:
@@ -80,11 +27,11 @@
 - repo: homebrew
   srcname: locust
   visiblename: locust
-  version: 2.47.0
+  version: 2.48.0
   origversion: null
   status: newest
   summary: Scalable user load testing tool written in Python
-- repo: kali_rolling
+- repo: raspbian_testing
   subrepo: main
   srcname: locust
   binnames:
@@ -92,7 +39,7 @@
   visiblename: locust
   version: 2.47.0
   origversion: 2.47.0-1
-  status: newest
+  status: outdated
   maintainers:
     - morph@debian.org
   categories:
@@ -110,14 +57,14 @@
     - morph@debian.org
   categories:
     - misc
-- repo: parrot
-  subrepo: parrot-updates/main
+- repo: kali_rolling
+  subrepo: main
   srcname: locust
   binnames:
     - python3-locust
   visiblename: locust
-  version: 2.24.0
-  origversion: 2.24.0-1
+  version: 2.47.0
+  origversion: 2.47.0-1
   status: outdated
   maintainers:
     - morph@debian.org
@@ -163,15 +110,15 @@
     - morph@debian.org
   categories:
     - misc
-- repo: raspbian_testing
-  subrepo: main
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: locust
   binnames:
     - python3-locust
   visiblename: locust
-  version: 2.47.0
-  origversion: 2.47.0-1
-  status: newest
+  version: 2.24.0
+  origversion: 2.24.0-1
+  status: outdated
   maintainers:
     - morph@debian.org
   categories:
@@ -201,8 +148,22 @@
     - team+python@tracker.debian.org
   categories:
     - universe/misc
-- repo: ubuntu_24_04
-  subrepo: noble/universe
+- repo: debian_12
+  subrepo: bookworm/main
+  srcname: locust
+  binnames:
+    - python3-locust
+  visiblename: locust
+  version: 2.12.1
+  origversion: 2.12.1-1
+  status: outdated
+  maintainers:
+    - morph@debian.org
+    - team+python@tracker.debian.org
+  categories:
+    - misc
+- repo: debian_13
+  subrepo: trixie/main
   srcname: locust
   binnames:
     - python3-locust
@@ -213,7 +174,33 @@
   maintainers:
     - morph@debian.org
   categories:
-    - universe/misc
+    - misc
+- repo: debian_14
+  subrepo: forky/main
+  srcname: locust
+  binnames:
+    - python3-locust
+  visiblename: locust
+  version: 2.47.0
+  origversion: 2.47.0-1
+  status: outdated
+  maintainers:
+    - morph@debian.org
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: locust
+  binnames:
+    - python3-locust
+  visiblename: locust
+  version: 2.47.0
+  origversion: 2.47.0-1
+  status: outdated
+  maintainers:
+    - morph@debian.org
+  categories:
+    - misc
 - repo: ubuntu_24_04
   subrepo: noble-updates/universe
   srcname: locust
@@ -227,14 +214,27 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: locust
+  binnames:
+    - python3-locust
+  visiblename: locust
+  version: 2.24.0
+  origversion: 2.24.0-1
+  status: outdated
+  maintainers:
+    - morph@debian.org
+  categories:
+    - universe/misc
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
   srcname: locust
   binnames:
     - python3-locust
   visiblename: locust
-  version: 2.46.7
-  origversion: 2.46.7-6
+  version: 2.47.0
+  origversion: 2.47.0-1
   status: outdated
   maintainers:
     - morph@debian.org
