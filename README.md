@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 28,367 · **Forks**: 3,307 · **Open issues**: 1,810 · **Contributors**: 362
+- **Stars**: 28,369 · **Forks**: 3,309 · **Open issues**: 1,810 · **Contributors**: 362
 
 ## Totals (cumulative)
 
-- **Releases**: 205 · **Merged PRs**: 1315 · **Open PRs**: 49 · **Closed issues**: 1803 · **Open issues**: 7 · **Commits**: 6765
+- **Releases**: 205 · **Merged PRs**: 1315 · **Open PRs**: 51 · **Closed issues**: 1803 · **Open issues**: 7 · **Commits**: 6765
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 14 | 41 | 0 | 4 | 18 |
-| last60d | 2026-10-22 | 1 | 46 | 44 | 3 | 6 | 51 |
-| 90d | 2026-09-22 | 3 | 80 | 49 | 14 | 7 | 101 |
-| last180d | 2026-06-24 | 11 | 137 | 49 | 27 | 7 | 204 |
-| 360d | 2025-12-26 | 21 | 192 | 49 | 46 | 7 | 342 |
-| last720d | 2024-12-31 | 73 | 361 | 49 | 106 | 7 | 1274 |
+| 30d | 2026-11-22 | 1 | 14 | 43 | 0 | 4 | 18 |
+| last60d | 2026-10-23 | 1 | 46 | 46 | 3 | 6 | 51 |
+| 90d | 2026-09-23 | 3 | 79 | 51 | 14 | 7 | 101 |
+| last180d | 2026-06-25 | 11 | 137 | 51 | 27 | 7 | 204 |
+| 360d | 2025-12-27 | 21 | 192 | 51 | 46 | 7 | 342 |
+| last720d | 2025-01-01 | 73 | 361 | 51 | 106 | 7 | 1274 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for locust lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:29:45Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:40:44Z._
