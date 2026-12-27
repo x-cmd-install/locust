@@ -14,13 +14,13 @@ x install locust
 
 ## Code insight
 
-Total: **41,439** lines of code across **334** files in the top 5 languages.
+Total: **41,762** lines of code across **334** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 29,128 | 1,415 | 6,333 | 153 |
+| Python | 29,441 | 1,435 | 6,371 | 153 |
 | Tsx | 5,083 | 23 | 851 | 90 |
-| ReStructuredText | 4,075 | 0 | 1,871 | 30 |
+| ReStructuredText | 4,085 | 0 | 1,876 | 30 |
 | TypeScript | 2,215 | 12 | 347 | 59 |
 | Toml | 242 | 32 | 46 | 2 |
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.48.0` (2026-12-02)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-26
 
 ## Popularity
 
-- **Stars**: 28,376 · **Forks**: 3,320 · **Open issues**: 1,811 · **Contributors**: 362
+- **Stars**: 28,378 · **Forks**: 3,323 · **Open issues**: 1,812 · **Contributors**: 371
 
 ## Totals (cumulative)
 
-- **Releases**: 205 · **Merged PRs**: 1315 · **Open PRs**: 62 · **Closed issues**: 1803 · **Open issues**: 8 · **Commits**: 6765
+- **Releases**: 205 · **Merged PRs**: 1327 · **Open PRs**: 44 · **Closed issues**: 1805 · **Open issues**: 7 · **Commits**: 6804
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 13 | 54 | 0 | 5 | 18 |
-| last60d | 2026-10-27 | 1 | 43 | 57 | 3 | 7 | 51 |
-| 90d | 2026-09-27 | 3 | 79 | 62 | 14 | 8 | 101 |
-| last180d | 2026-06-29 | 11 | 135 | 62 | 24 | 8 | 204 |
-| 360d | 2025-12-31 | 20 | 190 | 62 | 46 | 8 | 342 |
-| last720d | 2025-01-05 | 73 | 360 | 62 | 106 | 8 | 1271 |
+| 30d | 2026-11-27 | 1 | 21 | 39 | 1 | 5 | 33 |
+| last60d | 2026-10-28 | 1 | 54 | 39 | 5 | 6 | 64 |
+| 90d | 2026-09-28 | 3 | 91 | 44 | 16 | 7 | 116 |
+| last180d | 2026-06-30 | 11 | 146 | 44 | 24 | 7 | 221 |
+| 360d | 2026-01-01 | 20 | 199 | 44 | 48 | 7 | 361 |
+| last720d | 2025-01-06 | 73 | 372 | 44 | 108 | 7 | 1304 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for locust lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:50:05Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:37:41Z._
