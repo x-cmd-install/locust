@@ -14,11 +14,11 @@ x install locust
 
 ## Code insight
 
-Total: **41,762** lines of code across **334** files in the top 5 languages.
+Total: **41,763** lines of code across **334** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 29,441 | 1,435 | 6,371 | 153 |
+| Python | 29,442 | 1,435 | 6,371 | 153 |
 | Tsx | 5,083 | 23 | 851 | 90 |
 | ReStructuredText | 4,085 | 0 | 1,876 | 30 |
 | TypeScript | 2,215 | 12 | 347 | 59 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.48.0` (2026-12-02)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 
 ## Popularity
 
-- **Stars**: 28,378 · **Forks**: 3,323 · **Open issues**: 1,812 · **Contributors**: 371
+- **Stars**: 28,379 · **Forks**: 3,327 · **Open issues**: 1,814 · **Contributors**: 371
 
 ## Totals (cumulative)
 
-- **Releases**: 205 · **Merged PRs**: 1327 · **Open PRs**: 44 · **Closed issues**: 1805 · **Open issues**: 7 · **Commits**: 6804
+- **Releases**: 205 · **Merged PRs**: 1328 · **Open PRs**: 44 · **Closed issues**: 1805 · **Open issues**: 9 · **Commits**: 6807
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 21 | 39 | 1 | 5 | 33 |
-| last60d | 2026-10-28 | 1 | 54 | 39 | 5 | 6 | 64 |
-| 90d | 2026-09-28 | 3 | 91 | 44 | 16 | 7 | 116 |
-| last180d | 2026-06-30 | 11 | 146 | 44 | 24 | 7 | 221 |
-| 360d | 2026-01-01 | 20 | 199 | 44 | 48 | 7 | 361 |
-| last720d | 2025-01-06 | 73 | 372 | 44 | 108 | 7 | 1304 |
+| 30d | 2026-11-28 | 1 | 21 | 39 | 1 | 7 | 35 |
+| last60d | 2026-10-29 | 1 | 55 | 39 | 5 | 8 | 66 |
+| 90d | 2026-09-29 | 3 | 90 | 44 | 15 | 9 | 118 |
+| last180d | 2026-07-01 | 11 | 140 | 44 | 23 | 9 | 223 |
+| 360d | 2026-01-02 | 20 | 200 | 44 | 48 | 9 | 363 |
+| last720d | 2025-01-07 | 73 | 373 | 44 | 108 | 9 | 1307 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for locust lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:37:41Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:08:57Z._
