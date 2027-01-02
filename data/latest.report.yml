@@ -7,7 +7,7 @@ about:
   latestVersion: "2.49.0"
   latestRelease: "2.49.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:40:54Z
+  collectedAt: 2027-01-02T06:00:14Z
 timeline:
   created: 2011-02-17
   lastCommit: 2026-12-30
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-12-29
   lastPrerelease: 
 popularity:
-  star: 28385
+  star: 28391
   watcher: 415
   fork: 3333
   release: 206
@@ -32,23 +32,23 @@ language:
 totalBytes: 1594401
 recent:
   last30d:
-    since: 2026-12-02
-    release: 2
-    mergedPR: 38
+    since: 2026-12-03
+    release: 1
+    mergedPR: 37
     openPR: 38
     closedIssue: 1
     openIssue: 8
     commit: 71
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 2
-    mergedPR: 65
+    mergedPR: 63
     openPR: 38
     closedIssue: 7
     openIssue: 9
     commit: 102
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 4
     mergedPR: 102
     openPR: 42
@@ -56,7 +56,7 @@ recent:
     openIssue: 10
     commit: 156
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 12
     mergedPR: 160
     openPR: 42
@@ -64,17 +64,17 @@ recent:
     openIssue: 10
     commit: 261
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 21
-    mergedPR: 219
+    mergedPR: 218
     openPR: 42
     closedIssue: 50
     openIssue: 10
     commit: 401
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 74
-    mergedPR: 390
+    mergedPR: 388
     openPR: 42
     closedIssue: 110
     openIssue: 10
@@ -88,7 +88,7 @@ total:
   commit: 6870
 ---
 path: /home/runner/.x-repo/github.com/locustio/locust
-collectedAt: 2027-01-01T06:40:59Z
+collectedAt: 2027-01-02T06:00:22Z
 loc:
   Python:
     code: 30069
