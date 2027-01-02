@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 28,385 · **Forks**: 3,333 · **Open issues**: 1,817 · **Contributors**: 384
+- **Stars**: 28,391 · **Forks**: 3,333 · **Open issues**: 1,817 · **Contributors**: 384
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 38 | 38 | 1 | 8 | 71 |
-| last60d | 2026-11-02 | 2 | 65 | 38 | 7 | 9 | 102 |
-| 90d | 2026-10-03 | 4 | 102 | 42 | 11 | 10 | 156 |
-| last180d | 2026-07-05 | 12 | 160 | 42 | 25 | 10 | 261 |
-| 360d | 2026-01-06 | 21 | 219 | 42 | 50 | 10 | 401 |
-| last720d | 2025-01-11 | 74 | 390 | 42 | 110 | 10 | 1365 |
+| 30d | 2026-12-03 | 1 | 37 | 38 | 1 | 8 | 71 |
+| last60d | 2026-11-03 | 2 | 63 | 38 | 7 | 9 | 102 |
+| 90d | 2026-10-04 | 4 | 102 | 42 | 11 | 10 | 156 |
+| last180d | 2026-07-06 | 12 | 160 | 42 | 25 | 10 | 261 |
+| 360d | 2026-01-07 | 21 | 218 | 42 | 50 | 10 | 401 |
+| last720d | 2025-01-12 | 74 | 388 | 42 | 110 | 10 | 1365 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for locust lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:41:20Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:00:47Z._
